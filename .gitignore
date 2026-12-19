@@ -1,0 +1,20 @@
+# Files that should never be committed to GitHub.
+
+# Downloaded packages (recreated by "npm install")
+node_modules/
+
+# Files Next.js creates when it runs or builds
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+
+# Secrets (this site has none, but this keeps any out by default)
+.env*
+
+# Vercel and log files
+.vercel/
+*.log
+
+# Claude's own settings for this computer
+.claude/
